@@ -6,7 +6,7 @@
 
 সর্বশেষ সংস্করণ ডাউনলোড করতে **Releases** অংশ থেকে APK ফাইলটি নামান:
 
-**[Photocard Maker v1.7 ডাউনলোড](https://github.com/bdrayhanfc667/photocard-app/releases/download/v1.7/PhotocardMaker-v1.7.apk)**
+**[Photocard Maker v1.8 ডাউনলোড](https://github.com/bdrayhanfc667/photocard-app/releases/download/v1.8/PhotocardMaker-v1.8.apk)**
 
 ## যা যা আছে
 

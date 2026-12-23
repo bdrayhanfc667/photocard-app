@@ -1,1 +1,11 @@
-{"apkUrl": "https://github.com/bdrayhanfc667/photocard-app/releases/download/v1.7/PhotocardMaker-v1.7.apk", "notes": "অ্যাপ খোলার সমস্যা ঠিক করা হয়েছে\n১ মাস ফ্রি ট্রায়াল — সব ফিচার ফ্রি\nPRO মাত্র ৫০ টাকা/মাস ও ৬০০ টাকা/বছর — বিকাশ/নগদে পেমেন্ট করে কী দিয়ে চালু করুন\nনতুন লোগো ও Photocard Maker নাম", "versionCode": 11, "versionName": "1.7", "whatsNew": ["অ্যাপ খোলার সমস্যা ঠিক করা হয়েছে", "১ মাস ফ্রি ট্রায়াল — সব ফিচার ফ্রি", "PRO মাত্র ৫০ টাকা/মাস ও ৬০০ টাকা/বছর — বিকাশ/নগদে পেমেন্ট করে কী দিয়ে চালু করুন", "নতুন লোগো ও Photocard Maker নাম"]}
+{
+  "apkUrl": "https://github.com/bdrayhanfc667/photocard-app/releases/download/v1.8/PhotocardMaker-v1.8.apk",
+  "notes": "পেমেন্ট স্ক্রিন আরো সহজ করা হয়েছে\n১ মাস ফ্রি ট্রায়াল — সব ফিচার ফ্রি\nPRO মাত্র ৫০ টাকা/মাস ও ৬০০ টাকা/বছর",
+  "versionCode": 12,
+  "versionName": "1.8",
+  "whatsNew": [
+    "পেমেন্ট স্ক্রিন আরো সহজ করা হয়েছে",
+    "১ মাস ফ্রি ট্রায়াল — সব ফিচার ফ্রি",
+    "PRO মাত্র ৫০ টাকা/মাস ও ৬০০ টাকা/বছর"
+  ]
+}
